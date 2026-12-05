@@ -82,13 +82,24 @@ function makeDeterministicEnvAdminRecord(username, password) {
   return { username, salt, hash: hashPw(password, salt) };
 }
 
+const DEFAULT_ADMIN_USERNAME = "ishiipaquera@gmail.com";
+
 let printedLocalBanner = false;
 async function resolveAdminRecord() {
-  const existing = await store.getAdminAccount();
-  if (existing && existing.username && existing.salt && existing.hash) return existing;
-
-  const envUser = String(process.env.ADMIN_USERNAME || "admin").trim() || "admin";
+  const configuredUser = String(process.env.ADMIN_USERNAME || "").trim();
+  const envUser = configuredUser || DEFAULT_ADMIN_USERNAME;
   const envPass = String(process.env.ADMIN_PASSWORD || "");
+
+  const existing = await store.getAdminAccount();
+  if (existing && existing.username && existing.salt && existing.hash) {
+    // If ADMIN_USERNAME was explicitly changed via env and differs from stored row, allow re-seeding with ADMIN_PASSWORD
+    if (!configuredUser || existing.username.toLowerCase() === configuredUser.toLowerCase()) {
+      return existing;
+    }
+    if (!envPass) {
+      return { ...existing, username: configuredUser };
+    }
+  }
 
   if (envPass) {
     const rec = makeAdminRecord(envUser, envPass);
@@ -111,7 +122,7 @@ async function resolveAdminRecord() {
     printedLocalBanner = true;
     console.log("\n  ==============================================================");
     console.log("   LOCAL DEV ADMIN LOGIN (shown on first start)");
-    console.log("     Username: " + envUser);
+    console.log("     Email / Username: " + envUser);
     console.log("     Password: " + devPass);
     console.log("   Sign in at /admin-login.html or set ADMIN_PASSWORD in .env.");
     console.log("  ==============================================================\n");
@@ -197,6 +208,53 @@ function originAllowedForCsrf(req) {
 
 const wrapAsync = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 
+const USER_SESSION_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
+const USERNAME_RULE = /^[a-z0-9._]{3,20}$/i;
+const EMAIL_RULE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+function createUserSessionToken(user) {
+  const secret = getAuthSecret();
+  const now = Date.now();
+  const payload = { uid: user.id, iat: now, exp: now + USER_SESSION_MS };
+  const body = b64url(JSON.stringify(payload));
+  const sig = signHmac(secret, "usr:" + body);
+  return `${body}.${sig}`;
+}
+
+async function getAuthenticatedUser(req) {
+  const token = parseCookies(req).ais_user;
+  if (!token || typeof token !== "string") return null;
+  const parts = token.split(".");
+  if (parts.length !== 2) return null;
+  const [body, sig] = parts;
+
+  let secret;
+  try { secret = getAuthSecret(); } catch (_) { return null; }
+
+  const expectedSig = signHmac(secret, "usr:" + body);
+  const sigBuf = Buffer.from(sig);
+  const expBuf = Buffer.from(expectedSig);
+  if (sigBuf.length !== expBuf.length || !crypto.timingSafeEqual(sigBuf, expBuf)) return null;
+
+  let payload;
+  try { payload = JSON.parse(Buffer.from(body, "base64url").toString("utf8")); }
+  catch (_) { return null; }
+
+  if (!payload || !payload.uid || typeof payload.exp !== "number" || payload.exp < Date.now()) return null;
+  return store.getCustomerById(payload.uid);
+}
+
+function userCookieFor(req, token, maxAge) {
+  const secure = isHttps(req) ? "; Secure" : "";
+  return `ais_user=${encodeURIComponent(token)}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${maxAge}${secure}`;
+}
+
+function isReservedAdminId(val) {
+  const clean = String(val || "").trim().toLowerCase();
+  const configured = String(process.env.ADMIN_USERNAME || DEFAULT_ADMIN_USERNAME).trim().toLowerCase();
+  return clean === "admin" || clean === "administrator" || clean === configured || clean === DEFAULT_ADMIN_USERNAME.toLowerCase();
+}
+
 const adminOnly = fn => wrapAsync(async (req, res, next) => {
   res.setHeader("Cache-Control", "no-store");
   if (!["GET", "HEAD", "OPTIONS"].includes(req.method) && !originAllowedForCsrf(req)) {
@@ -205,6 +263,17 @@ const adminOnly = fn => wrapAsync(async (req, res, next) => {
   const admin = await getAuthenticatedAdmin(req);
   if (!admin) return res.status(401).json({ success: false, message: "Please sign in as an administrator." });
   req.admin = admin;
+  return fn(req, res, next);
+});
+
+const userOnly = fn => wrapAsync(async (req, res, next) => {
+  res.setHeader("Cache-Control", "no-store");
+  if (!["GET", "HEAD", "OPTIONS"].includes(req.method) && !originAllowedForCsrf(req)) {
+    return res.status(403).json({ success: false, message: "Forbidden origin." });
+  }
+  const user = await getAuthenticatedUser(req);
+  if (!user) return res.status(401).json({ success: false, message: "Please sign in to your account." });
+  req.user = user;
   return fn(req, res, next);
 });
 
@@ -221,6 +290,150 @@ api.get("/health", (req, res) => {
     runtime: IS_NETLIFY ? "netlify-functions" : "node-express"
   });
 });
+
+// ----- Customer auth & account endpoints (Supabase Auth + customer_profiles) -----
+api.post("/auth/register", wrapAsync(async (req, res) => {
+  res.setHeader("Cache-Control", "no-store");
+  const b = req.body || {};
+  const name = String(b.name || "").trim();
+  const username = String(b.username || "").trim();
+  const email = String(b.email || "").trim().toLowerCase();
+  const password = String(b.password || "");
+
+  if (!name) return res.status(400).json({ success: false, message: "Enter your full name." });
+  if (!USERNAME_RULE.test(username)) {
+    return res.status(400).json({ success: false, message: "Username must be 3–20 characters: letters, numbers, dots or underscores." });
+  }
+  if (!EMAIL_RULE.test(email)) return res.status(400).json({ success: false, message: "Enter a valid email address." });
+  if (password.length < 6) return res.status(400).json({ success: false, message: "Use at least 6 characters for your password." });
+  if (isReservedAdminId(email) || isReservedAdminId(username)) {
+    return res.status(400).json({ success: false, message: "That email or username is reserved." });
+  }
+  if (await store.isCustomerEmailTaken(email)) {
+    return res.status(409).json({ success: false, message: "An account with this email already exists." });
+  }
+  if (await store.isCustomerUsernameTaken(username)) {
+    return res.status(409).json({ success: false, message: "That username is taken. Try another one." });
+  }
+
+  const user = await store.registerCustomer({ name, username, email, password });
+  const token = createUserSessionToken(user);
+  res.setHeader("Set-Cookie", userCookieFor(req, token, Math.floor(USER_SESSION_MS / 1000)));
+  res.status(201).json({ success: true, data: user });
+}));
+
+api.post("/auth/login", wrapAsync(async (req, res) => {
+  res.setHeader("Cache-Control", "no-store");
+  const b = req.body || {};
+  const identifier = String(b.identifier || b.email || b.username || "").trim();
+  const password = String(b.password || "");
+  if (!identifier || !password) {
+    return res.status(400).json({ success: false, message: "Enter your email/username and password." });
+  }
+
+  // Check if this is the store administrator first
+  const adminRec = await resolveAdminRecord();
+  if (adminRec && identifier.toLowerCase() === adminRec.username.toLowerCase()) {
+    const ip = req.ip || (req.socket && req.socket.remoteAddress) || "?";
+    const a = attempts.get(ip) || { count: 0, until: 0 };
+    if (a.until > Date.now()) {
+      return res.status(429).json({ success: false, message: "Too many attempts. Please wait 15 minutes and try again." });
+    }
+    if (passwordMatches(password, adminRec)) {
+      attempts.delete(ip);
+      const token = createSessionToken(adminRec);
+      res.setHeader("Set-Cookie", cookieFor(req, token, Math.floor(SESSION_MS / 1000)));
+      return res.json({ success: true, role: "admin", username: adminRec.username });
+    }
+    a.count += 1;
+    if (a.count >= 5) { a.until = Date.now() + 15 * 60 * 1000; a.count = 0; }
+    attempts.set(ip, a);
+    return res.status(401).json({ success: false, message: "Email, username or password is incorrect." });
+  }
+
+  const user = await store.findCustomerByLogin(identifier);
+  if (!user || !(await store.verifyCustomerPassword(user, password))) {
+    return res.status(401).json({
+      success: false,
+      message: "Email, username or password is incorrect. Create an account first if you are new."
+    });
+  }
+
+  const token = createUserSessionToken(user);
+  res.setHeader("Set-Cookie", userCookieFor(req, token, Math.floor(USER_SESSION_MS / 1000)));
+  res.json({ success: true, role: "customer", data: user });
+}));
+
+api.post("/auth/logout", (req, res) => {
+  res.setHeader("Cache-Control", "no-store");
+  res.setHeader("Set-Cookie", userCookieFor(req, "", 0));
+  res.json({ success: true });
+});
+
+api.get("/auth/me", userOnly((req, res) => {
+  res.json({ success: true, data: req.user });
+}));
+
+api.put("/account/profile", userOnly(async (req, res) => {
+  const b = req.body || {};
+  const name = String(b.name || "").trim();
+  const username = String(b.username || "").trim();
+  const email = String(b.email || "").trim().toLowerCase();
+  const phone = String(b.phone || "").trim();
+  const address = String(b.address || "").trim();
+
+  if (!name) return res.status(400).json({ success: false, message: "Enter your full name." });
+  if (!USERNAME_RULE.test(username)) {
+    return res.status(400).json({ success: false, message: "Username must be 3–20 characters: letters, numbers, dots or underscores." });
+  }
+  if (!EMAIL_RULE.test(email)) return res.status(400).json({ success: false, message: "Enter a valid email address." });
+  if (isReservedAdminId(email) || isReservedAdminId(username)) {
+    return res.status(400).json({ success: false, message: "That email or username is reserved." });
+  }
+  if (email !== req.user.email && (await store.isCustomerEmailTaken(email, req.user.id))) {
+    return res.status(409).json({ success: false, message: "Another account already uses this email." });
+  }
+  if (await store.isCustomerUsernameTaken(username, req.user.id)) {
+    return res.status(409).json({ success: false, message: "That username is taken. Try another one." });
+  }
+
+  const updated = await store.updateCustomerProfile(req.user.id, { name, username, email, phone, address });
+  res.json({ success: true, data: updated });
+}));
+
+api.put("/account/avatar", userOnly(async (req, res) => {
+  const photo = req.body ? req.body.photo : null;
+  if (photo !== null && photo !== "") {
+    if (typeof photo !== "string" || !/^data:image\/(jpeg|png|webp);base64,/.test(photo)) {
+      return res.status(400).json({ success: false, message: "Choose a valid JPG, PNG or WebP image." });
+    }
+    if (photo.length > 600000) {
+      return res.status(400).json({ success: false, message: "Profile image is too large." });
+    }
+  }
+  const updated = await store.updateCustomerAvatar(req.user.id, photo || null);
+  res.json({ success: true, data: updated });
+}));
+
+api.post("/account/password", userOnly(async (req, res) => {
+  const { current, next } = req.body || {};
+  if (!(await store.verifyCustomerPassword(req.user, String(current || "")))) {
+    return res.status(400).json({ success: false, message: "Your current password is not correct." });
+  }
+  if (typeof next !== "string" || next.length < 6) {
+    return res.status(400).json({ success: false, message: "Use at least 6 characters for your new password." });
+  }
+  if (next === current) {
+    return res.status(400).json({ success: false, message: "Choose a password that is different from your current one." });
+  }
+  await store.updateCustomerPassword(req.user.id, next);
+  res.json({ success: true });
+}));
+
+api.get("/account/orders", userOnly(async (req, res) => {
+  const list = await store.getOrdersByCustomerEmail(req.user.email);
+  res.json({ success: true, data: list });
+}));
 
 // ----- Admin auth endpoints -----
 api.post("/admin/login", wrapAsync(async (req, res) => {
