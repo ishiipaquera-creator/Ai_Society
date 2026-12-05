@@ -1,0 +1,3578 @@
+[
+  {
+    "id": 1,
+    "name": "Midnight Bloom",
+    "category": "Formal",
+    "price": 550,
+    "days": 3,
+    "img": "images/products/01-midnight-bloom.jpg",
+    "desc": "A romantic statement piece for evening occasions.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          54.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          54.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          55.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          55.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          56.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 2,
+    "name": "The Rosé Edit",
+    "category": "Wedding Guest",
+    "price": 450,
+    "days": 3,
+    "img": "images/products/02-the-ros-edit.jpg",
+    "desc": "A blush floor-length gown with a beaded halter neckline, satin roses at the waist and a side slit.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          57.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          57.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          58.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          58.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          59.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 3,
+    "name": "Ivory Grace",
+    "category": "Minimal",
+    "price": 500,
+    "days": 3,
+    "img": "images/products/03-ivory-grace.jpg",
+    "desc": "Understated elegance with a timeless finish.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          41.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          41.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          42.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          42.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          43.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 4,
+    "name": "Afterglow Satin",
+    "category": "Formal",
+    "price": 650,
+    "days": 3,
+    "img": "images/products/04-afterglow-satin.jpg",
+    "desc": "A blush satin mermaid gown with sparkle detail, oversized bows and a sweeping train.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          59.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          59.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          60.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          60.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          61.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 5,
+    "name": "Golden Hour",
+    "category": "Formal",
+    "price": 480,
+    "days": 3,
+    "img": "images/products/05-golden-hour.jpg",
+    "desc": "A strapless champagne gown with beaded detail and a bronze satin bow with a flowing train.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          59.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          59.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          60.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          60.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          61.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 6,
+    "name": "The Muse",
+    "category": "Outerwear",
+    "price": 520,
+    "days": 3,
+    "img": "images/products/06-the-muse.jpg",
+    "desc": "A cream long coat with a bow cape collar, ruffled cuffs and jewelled buttons.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Shoulder",
+        "Sleeve",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          14.5,
+          23,
+          43.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          15,
+          23.5,
+          43.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          15.5,
+          24,
+          44.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          16,
+          24.5,
+          44.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          16.5,
+          25,
+          45.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 7,
+    "name": "Ivory Bloom",
+    "category": "Formal",
+    "price": 700,
+    "days": 3,
+    "img": "images/products/07-ivory-bloom.jpg",
+    "desc": "An ivory off-shoulder mermaid gown with 3D floral and beaded detail and a ruffled train.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          59.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          59.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          60.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          60.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          61.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 8,
+    "name": "Soft Romance",
+    "category": "Co-ords",
+    "price": 430,
+    "days": 3,
+    "img": "images/products/08-soft-romance.jpg",
+    "desc": "A floral jacquard corset-style set with a flared mini skirt.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Top length",
+        "Bottom length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          14.0,
+          14.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          14.5,
+          14.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          15.0,
+          15.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          15.5,
+          15.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          16.0,
+          16.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 9,
+    "name": "Champagne Moment",
+    "category": "Formal",
+    "price": 750,
+    "days": 3,
+    "img": "images/products/09-champagne-moment.jpg",
+    "desc": "A graceful gown for formal celebrations.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          54.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          54.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          55.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          55.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          56.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 10,
+    "name": "Blush Affair",
+    "category": "Party",
+    "price": 490,
+    "days": 3,
+    "img": "images/products/10-blush-affair.jpg",
+    "desc": "A charming dress for birthdays and parties.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          37.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          37.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          38.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          38.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          39.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 11,
+    "name": "Classic Noir",
+    "category": "Formal",
+    "price": 620,
+    "days": 3,
+    "img": "images/products/11-classic-noir.jpg",
+    "desc": "A timeless dark look with a modern silhouette.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          54.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          54.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          55.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          55.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          56.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 12,
+    "name": "Snow Tweed Coat",
+    "category": "Outerwear",
+    "price": 390,
+    "days": 3,
+    "img": "images/products/12-snow-tweed-coat.jpg",
+    "desc": "A cream tweed cape coat with a bow, soft fluffy trim and a flared skirt.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Shoulder",
+        "Sleeve",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          14.5,
+          23,
+          27.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          15,
+          23.5,
+          27.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          15.5,
+          24,
+          28.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          16,
+          24.5,
+          28.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          16.5,
+          25,
+          29.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 13,
+    "name": "Garden Muse",
+    "category": "Party",
+    "price": 520,
+    "days": 3,
+    "img": "images/products/13-garden-muse.jpg",
+    "desc": "A light floral-inspired look for garden events.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          37.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          37.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          38.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          38.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          39.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 14,
+    "name": "Modern Muse Set",
+    "category": "Co-ords",
+    "price": 580,
+    "days": 3,
+    "img": "images/products/14-modern-muse-set.jpg",
+    "desc": "A floral corset top with a button front and a matching mini skirt in soft neutral tones.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Top length",
+        "Bottom length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          13.0,
+          14.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          13.5,
+          14.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          14.0,
+          15.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          14.5,
+          15.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          15.0,
+          16.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 15,
+    "name": "City Chic",
+    "category": "Co-ords",
+    "price": 530,
+    "days": 3,
+    "img": "images/products/15-city-chic.jpg",
+    "desc": "A striped blue strapless button-front top with a matching bubble mini skirt.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Top length",
+        "Bottom length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          13.0,
+          13.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          13.5,
+          13.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          14.0,
+          14.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          14.5,
+          14.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          15.0,
+          15.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 16,
+    "name": "Cloud Satin",
+    "category": "Formal",
+    "price": 600,
+    "days": 3,
+    "img": "images/products/16-cloud-satin.jpg",
+    "desc": "A white satin strapless gown with a draped overskirt and a sparkling lace panel.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          59.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          59.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          60.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          60.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          61.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 17,
+    "name": "Navy Bow Satin",
+    "category": "Cocktail",
+    "price": 580,
+    "days": 3,
+    "img": "images/products/17-navy-bow-satin.jpg",
+    "desc": "A navy satin bubble-skirt dress with a boned bodice, a jewelled bow and sheer off-shoulder tulle.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          33.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          33.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          34.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          34.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          35.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 18,
+    "name": "Pearl Mist",
+    "category": "Cocktail",
+    "price": 540,
+    "days": 3,
+    "img": "images/products/18-pearl-mist.jpg",
+    "desc": "A white sleeveless mini dress with a bow at the neckline and 3D roses along a scalloped hem over tulle.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          33.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          33.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          34.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          34.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          35.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 19,
+    "name": "Emerald Hour",
+    "category": "Formal",
+    "price": 620,
+    "days": 3,
+    "img": "images/products/19-emerald-hour.jpg",
+    "desc": "A green floral-embroidered organza dress with flowing sheer sleeves, a tasselled rope belt and a long sheer train.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          49.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          49.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          50.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          50.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          51.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 20,
+    "name": "Rouge Soirée",
+    "category": "Cocktail",
+    "price": 590,
+    "days": 3,
+    "img": "images/products/20-rouge-soir-e.jpg",
+    "desc": "A burgundy strapless mini with a sparkling bodice and a layered ruffle skirt fading to pink lace.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          32.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          32.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          33.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          33.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          34.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 21,
+    "name": "Daisy Lane",
+    "category": "Casual",
+    "price": 320,
+    "days": 3,
+    "img": "images/products/21-daisy-lane.jpg",
+    "desc": "A pale yellow satin mini dress with a draped off-the-shoulder neckline and a flared skirt.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          33.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          33.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          34.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          34.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          35.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 22,
+    "name": "Meadow Corset Set",
+    "category": "Co-ords",
+    "price": 380,
+    "days": 3,
+    "img": "images/products/22-meadow-corset-set.jpg",
+    "desc": "A green lace corset-style top with flowers and a ribbon bow, with a matching ruffled tulle skirt.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Top length",
+        "Bottom length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          13.0,
+          15.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          13.5,
+          15.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          14.0,
+          16.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          14.5,
+          16.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          15.0,
+          17.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 23,
+    "name": "Sage Sunday",
+    "category": "Casual",
+    "price": 340,
+    "days": 3,
+    "img": "images/products/23-sage-sunday.jpg",
+    "desc": "A soft green halter mini dress in layered lace and mesh with a flower detail and trailing ties.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          33.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          33.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          34.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          34.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          35.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 24,
+    "name": "Lemon Ruffle",
+    "category": "Casual",
+    "price": 420,
+    "days": 3,
+    "img": "images/products/24-lemon-ruffle.jpg",
+    "desc": "A pale yellow tiered ruffle mini dress with a ruched bodice and thin straps.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          31.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          31.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          32.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          32.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          33.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 25,
+    "name": "Garden Party Gown",
+    "category": "Wedding Guest",
+    "price": 680,
+    "days": 3,
+    "img": "images/products/25-garden-party-gown.jpg",
+    "desc": "A pale pink chiffon gown with a draped cowl neckline and a flowing side ruffle.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          57.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          57.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          58.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          58.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          59.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 26,
+    "name": "Blossom Butterfly",
+    "category": "Wedding Guest",
+    "price": 660,
+    "days": 3,
+    "img": "images/products/26-blossom-butterfly.jpg",
+    "desc": "A pink floral midi dress with beaded straps, 3D flowers and butterflies, and a sheer ruffled overlay.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          45.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          45.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          46.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          46.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          47.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 27,
+    "name": "Starlit Tutu",
+    "category": "Party",
+    "price": 640,
+    "days": 3,
+    "img": "images/products/27-starlit-tutu.jpg",
+    "desc": "A navy strapless mini with a sparkling bodice and a tiered tulle skirt in icy blue lace.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          31.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          31.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          32.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          32.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          33.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 28,
+    "name": "Rosewood Beaded",
+    "category": "Party",
+    "price": 610,
+    "days": 3,
+    "img": "images/products/28-rosewood-beaded.jpg",
+    "desc": "A dusty rose satin strapless mini with a beaded bodice and a full bubble skirt.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          29.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          29.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          30.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          30.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          31.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 29,
+    "name": "Ivory Lace Bow",
+    "category": "Cocktail",
+    "price": 290,
+    "days": 3,
+    "img": "images/products/29-ivory-lace-bow.jpg",
+    "desc": "A white lace mini dress with pearl detail and a large satin bow at the waist.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          31.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          31.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          32.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          32.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          33.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 30,
+    "name": "Rose Ombre",
+    "category": "Party",
+    "price": 330,
+    "days": 3,
+    "img": "images/products/30-rose-ombre.jpg",
+    "desc": "A pink ombre ruffle dress with white flowers at the straps, a pearl chain and a ribbon-trimmed hem.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          35.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          35.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          36.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          36.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          37.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 31,
+    "name": "Spring Butterfly",
+    "category": "Wedding Guest",
+    "price": 360,
+    "days": 3,
+    "img": "images/products/31-spring-butterfly.jpg",
+    "desc": "A green and yellow tie-dye midi dress with a pearl-beaded bodice, a pink rose, 3D butterflies and flowing ruffles.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          45.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          45.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          46.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          46.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          47.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 32,
+    "name": "Silver Crystal",
+    "category": "Party",
+    "price": 280,
+    "days": 3,
+    "img": "images/products/32-silver-crystal.jpg",
+    "desc": "A silver sweetheart mini with crystal-covered straps and bodice and a layered organza skirt edged in crystals.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          31.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          31.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          32.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          32.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          33.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 33,
+    "name": "Ivory Feather Cape",
+    "category": "Outerwear",
+    "price": 520,
+    "days": 3,
+    "img": "images/products/33-ivory-feather-cape.jpg",
+    "desc": "A cream cape with a bow tie at the neck and feather trim at the hem.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Shoulder",
+        "Sleeve",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          14.5,
+          23,
+          27.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          15,
+          23.5,
+          27.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          15.5,
+          24,
+          28.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          16,
+          24.5,
+          28.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          16.5,
+          25,
+          29.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 34,
+    "name": "Noir Fur Coat",
+    "category": "Outerwear",
+    "price": 720,
+    "days": 3,
+    "img": "images/products/34-noir-fur-coat.jpg",
+    "desc": "A black double-breasted coat with a fluffy white collar and cuffs and a lace-trimmed hem.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Shoulder",
+        "Sleeve",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          14.5,
+          23,
+          29.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          15,
+          23.5,
+          29.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          15.5,
+          24,
+          30.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          16,
+          24.5,
+          30.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          16.5,
+          25,
+          31.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 35,
+    "name": "Polka Dot Muse",
+    "category": "Casual",
+    "price": 450,
+    "days": 3,
+    "img": "images/products/35-polka-dot-muse.jpg",
+    "desc": "A cream one-shoulder mini dress with black polka dots and a long trailing sash.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          33.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          33.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          34.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          34.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          35.0
+        ]
+      }
+    }
+  },
+  {
+    "id": 36,
+    "name": "Rose Garden",
+    "category": "Wedding Guest",
+    "price": 300,
+    "days": 3,
+    "img": "images/products/36-rose-garden.jpg",
+    "desc": "A rose-print strapless mini dress with a cream off-the-shoulder bow wrap.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizeChart": {
+      "unit": "in",
+      "columns": [
+        "Bust",
+        "Waist",
+        "Hips",
+        "Length"
+      ],
+      "rows": {
+        "XS": [
+          [
+            30,
+            32
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          32.0
+        ],
+        "S": [
+          [
+            32,
+            34
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            35,
+            37
+          ],
+          32.5
+        ],
+        "M": [
+          [
+            34,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            37,
+            39
+          ],
+          33.0
+        ],
+        "L": [
+          [
+            36,
+            38
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            39,
+            41
+          ],
+          33.5
+        ],
+        "XL": [
+          [
+            38,
+            40
+          ],
+          [
+            31,
+            33
+          ],
+          [
+            41,
+            43
+          ],
+          34.0
+        ]
+      }
+    }
+  }
+]

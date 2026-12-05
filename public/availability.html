@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rental availability | AI Society</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/enhancements.css"></head><body><div id="siteHeader"></div><main class="container page-main"><div class="page-intro compact"><p class="eyebrow">PLAN AHEAD</p><h1>Rental <em>availability.</em></h1><p class="muted">Choose a dress and size, then pick your start and return dates to see when it is free.</p></div>
+<div class="checkout-layout avail-layout">
+  <section class="avail-main" aria-label="Availability calendar">
+    <div class="avail-controls">
+      <label>Dress<select id="availProduct"></select></label>
+      <div><span class="avail-label" id="sizeLabel">Size</span><div class="size-pills" id="availSizes" role="group" aria-labelledby="sizeLabel"></div></div>
+    </div>
+    <div class="cal">
+      <div class="cal-head"><button type="button" id="calPrev" aria-label="Previous month">‹</button><h2 id="calTitle" aria-live="polite"></h2><button type="button" id="calNext" aria-label="Next month">›</button></div>
+      <div class="cal-dow" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+      <div class="cal-grid" id="calGrid" role="group" aria-label="Days of the month"></div>
+      <ul class="cal-legend"><li><i class="sw sw-open"></i>Available</li><li><i class="sw sw-limited"></i>Few left</li><li><i class="sw sw-booked"></i>Booked</li><li><i class="sw sw-picked"></i>Your dates</li></ul>
+    </div>
+    <p id="bufferNote" class="fine-print"></p><p id="calMessage" class="form-message" role="status"></p>
+  </section>
+  <aside class="summary-card" id="availSummary"></aside>
+</div></main><div id="siteFooter"></div><script src="js/users.js"></script><script src="js/app.js"></script><script src="js/enhancements.js"></script><script src="js/availability.js"></script></body></html>

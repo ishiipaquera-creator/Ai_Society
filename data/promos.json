@@ -1,0 +1,29 @@
+[
+  {
+    "code": "WELCOME15",
+    "type": "percent",
+    "value": 15,
+    "minSpend": 0,
+    "newCustomersOnly": true,
+    "label": "15% off for new customers (first order)",
+    "active": true
+  },
+  {
+    "code": "NEWUSER100",
+    "type": "fixed",
+    "value": 100,
+    "minSpend": 1000,
+    "newCustomersOnly": true,
+    "label": "₱100 off your first order (min. ₱1,000)",
+    "active": true
+  },
+  {
+    "code": "AISOCIETY10",
+    "type": "percent",
+    "value": 10,
+    "minSpend": 500,
+    "newCustomersOnly": false,
+    "label": "10% off orders ₱500 and up",
+    "active": true
+  }
+]

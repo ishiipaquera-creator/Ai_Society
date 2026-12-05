@@ -1,0 +1,362 @@
+[
+  {
+    "productId": 1,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 2,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 3,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 4,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 5,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 6,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 7,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 8,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 9,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 10,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 11,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 12,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 13,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 14,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 15,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 16,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 17,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 18,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 19,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 20,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 21,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 22,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 23,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 24,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 25,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 26,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 27,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 28,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 29,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 30,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 31,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 32,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 33,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 34,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 35,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  },
+  {
+    "productId": 36,
+    "sizes": {
+      "XS": 2,
+      "S": 2,
+      "M": 2,
+      "L": 2,
+      "XL": 2
+    }
+  }
+]

@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Admin sign in | AI Society</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/enhancements.css"></head><body><main class="container page-main admin-login"><form id="adminLoginForm" class="contact-form" novalidate><p class="eyebrow">STAFF ONLY</p><h1>Admin <em>sign in.</em></h1><label>Username<input id="adminUser" autocomplete="username" required></label><label>Password<input id="adminPass" type="password" autocomplete="current-password" required></label><button class="btn btn-dark full" type="submit">Sign in →</button><p id="adminLoginMessage" class="form-message" role="alert"></p></form></main>
+<script>
+fetch("/api/admin/me",{credentials:"same-origin"}).then(r=>{if(r.ok)location.replace("admin-orders.html");}).catch(()=>{});
+document.getElementById("adminLoginForm").addEventListener("submit",async e=>{
+  e.preventDefault();const msg=document.getElementById("adminLoginMessage");msg.textContent="";
+  try{
+    const r=await fetch("/api/admin/login",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify({username:document.getElementById("adminUser").value,password:document.getElementById("adminPass").value})});
+    const d=await r.json();if(!r.ok)throw new Error(d.message);location.href="admin-orders.html";
+  }catch(err){msg.textContent=err.message==="Failed to fetch"?"Could not reach the server. Start it with npm start.":err.message;}
+});
+</script></body></html>

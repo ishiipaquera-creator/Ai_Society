@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Society | Sign in</title><link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/enhancements.css"></head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-visual">
+      <a class="brand brand-light" href="index.html">AI<span>SOCIETY</span></a>
+      <div class="auth-visual-copy">
+        <p class="eyebrow">THE ART OF DRESSING UP</p>
+        <h1>Dress to<br><em>feel something.</em></h1>
+        <p>Find a piece that makes your moment unforgettable. Curated looks, made for your next occasion.</p>
+      </div>
+      <p class="visual-foot">A wardrobe for every beautiful occasion.</p>
+    </section>
+    <section class="auth-panel">
+      <div class="auth-top"><a class="brand" href="index.html">AI<span>SOCIETY</span></a><span class="muted small">YOUR OCCASION, OUR COLLECTION</span></div>
+      <div class="auth-card">
+        <div class="auth-tabs"><button class="tab active" data-tab="login">Sign in</button><button class="tab" data-tab="register">Create account</button></div>
+        <form id="loginForm" class="auth-form">
+          <p class="eyebrow">WELCOME BACK</p><h2>Good to see you.</h2><p class="muted">Sign in to continue to your wardrobe.</p>
+          <label>Email or username<input type="text" id="loginEmail" placeholder="you@example.com or username" autocomplete="username" required></label>
+          <label>Password<input type="password" id="loginPassword" placeholder="Enter your password" required minlength="6"></label>
+          <button class="btn btn-dark full" type="submit">Sign in <span>→</span></button>
+          <p class="form-message" id="loginMessage"></p>
+          <p class="muted center small">New here? <button class="text-button" type="button" data-tab="register">Create an account</button></p>
+        </form>
+        <form id="registerForm" class="auth-form hidden">
+          <p class="eyebrow">JOIN AI SOCIETY</p><h2>Make it yours.</h2><p class="muted">Create an account to save your details and orders.</p>
+          <label>Full name<input type="text" id="registerName" placeholder="Your full name" required></label>
+          <label>Username<input type="text" id="registerUsername" placeholder="3–20 letters, numbers, . or _" minlength="3" maxlength="20" pattern="[A-Za-z0-9._]{3,20}" autocomplete="username" required></label>
+          <label>Email address<input type="email" id="registerEmail" placeholder="you@example.com" required></label>
+          <label>Password<input type="password" id="registerPassword" placeholder="At least 6 characters" required minlength="6"></label>
+          <button class="btn btn-dark full" type="submit">Create account <span>→</span></button>
+          <p class="form-message" id="registerMessage"></p>
+          <p class="muted center small">Already a member? <button class="text-button" type="button" data-tab="login">Sign in</button></p>
+        </form>
+        <p class="fine-print">By continuing, you agree to our demo store terms and privacy notice.</p>
+      </div>
+    </section>
+  </main>
+  <script src="js/users.js"></script>
+  <script src="js/auth.js"></script>
+</body></html>
